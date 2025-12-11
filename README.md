@@ -1,10 +1,12 @@
 # Safe Voyage
 
-Overview
+https://github.com/user-attachments/assets/7bc776b0-e886-497a-a72a-207a5afcf101
+
+## Overview
 - Purpose: Safe Voyage is a passenger safety platform connecting Tourists, Guides, and Police with real-time route tracking, geofencing, alerts, EFIR reporting/dispatch, panic escalation, AI safety scoring, and emergency calls.
 - Repo layout: backend services in `backend/`, web frontend in `frontend/`, mobile client in `mobile/`.
 
-Contents
+## Contents
 1. RBAC (Role-Based Access Control)
 2. Tourist & Guide
 3. Messaging between Guide and Tourist
@@ -65,13 +67,13 @@ Contents
 - Contacts: users register emergency contacts; panic triggers SMS/call notifications to these contacts and optionally to local emergency numbers.
 - Service: Twilio programmable voice and SMS integration lives in `backend/src/services/smsService.js` and requires environment credentials.
 
-Tech & Integrations
+## Tech & Integrations
 - Maps & Geofencing: supports Google Maps / Mapbox for UI; geofence math handled server-side via `backend/src/utils/geoUtils.js`.
 - Realtime: websockets or push notifications recommended for low-latency updates; mobile clients stream locations to backend.
 - Safety ML: offline training + deployed scoring endpoint that backend calls for real-time scoring.
 - Twilio: used for SMS and voice fallbacks. Add Twilio credentials to environment before enabling SMS/voice flows.
 
-Quick Start (dev)
+## Quick Start (dev)
 1. Backend: set environment variables and run:
 
 ```bash
@@ -90,6 +92,7 @@ npm start
 
 3. Mobile: install deps and run via React Native tooling per `/mobile`.
 
-Notes & Next Steps
+## Notes & Next Steps
+
 - Configure ML scoring endpoint to enable full alerting and safety scoring.
 - Consider adding tests and CI for EFIR workflows and geofence detection logic.
